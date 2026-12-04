@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Screen Dimmer</string>
+    <string name="dim_level">Dimness: %1$d%%</string>
+    <string name="perm_ok">Overlay permission: granted</string>
+    <string name="perm_missing">Overlay permission: not granted (turn the switch on to set it up)</string>
+    <string name="max_note">Maximum is 80%. Android blocks touches through stronger overlays.</string>
+    <string name="notif_title">Screen Dimmer is on</string>
+    <string name="notif_text">Tap to adjust, or turn it off</string>
+    <string name="notif_off">Turn off</string>
+</resources>
